@@ -46,6 +46,20 @@ Recurso tarefa:
 { "id": 1, "titulo": "estudar APIs", "concluida": false }
 ```
 
+## Exemplos (Prompt de Comando do Windows)
+
+No `cmd`, o JSON precisa de aspas duplas por fora e `\"` por dentro. Aspas simples causam o erro `JSON decode error`.
+
+```bat
+curl -s -X POST http://localhost:8000/tarefas -H "Content-Type: application/json" -d "{\"titulo\":\"estudar APIs\"}"
+
+curl -s http://localhost:8000/tarefas/1
+
+curl -s -X PUT http://localhost:8000/tarefas/1 -H "Content-Type: application/json" -d "{\"titulo\":\"estudar REST\",\"concluida\":true}"
+
+curl -s http://localhost:8000/tarefas
+```
+
 ## Exemplos (PowerShell)
 
 ```powershell
