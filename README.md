@@ -73,8 +73,3 @@ Invoke-RestMethod http://localhost:8000/tarefas/1 -Method Put -ContentType "appl
 
 Invoke-RestMethod http://localhost:8000/tarefas
 ```
------
-
-Criar um pull request informativo
-
- "Criando um sistema para gerar um CRUD com rest e enviar ao git"
